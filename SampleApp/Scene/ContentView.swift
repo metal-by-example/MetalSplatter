@@ -69,6 +69,8 @@ struct ContentView: View {
                             UTType(filenameExtension: "ply")!,
                             UTType(filenameExtension: "splat")!,
                             UTType(filenameExtension: "spz")!,
+                            UTType(filenameExtension: "gltf")!,
+                            UTType(filenameExtension: "glb")!,
                           ]) {
                 isPickingFile = false
                 switch $0 {

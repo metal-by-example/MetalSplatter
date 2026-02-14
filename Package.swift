@@ -34,6 +34,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/apple/swift-argument-parser", from: "1.0.0"),
         .package(url: "https://github.com/scier/spz-swift.git", from: "2.1.0"),
+        .package(url: "https://github.com/warrenm/GLTFKit2", from: "0.5.15"),
     ],
     targets: [
         .target(
@@ -53,6 +54,7 @@ let package = Package(
             dependencies: [
                 "PLYIO",
                 .product(name: "spz", package: "spz-swift"),
+                "GLTFKit2",
             ],
             path: "SplatIO",
             sources: [ "Sources" ]

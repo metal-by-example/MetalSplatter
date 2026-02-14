@@ -17,6 +17,7 @@ public class AutodetectSceneReader: SplatSceneReader {
         case .ply: try SplatPLYSceneReader(url)
         case .dotSplat: try DotSplatSceneReader(url)
         case .spz: try SPZSceneReader(url)
+        case .gltf: try GLTFSceneReader(url)
         case .none: throw Error.cannotDetermineFormat
         }
 
